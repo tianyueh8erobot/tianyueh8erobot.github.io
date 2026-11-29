@@ -5,13 +5,8 @@ title: research
 nav: true
 nav_order: 1
 ---
-Representative research work by Tianyue (* means equal contribution). For complete publication list, see his [google scholar](https://scholar.google.com/citations?user=xvFUxVsAAAAJ&hl=en) page.
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
+Selected publications (\* equal contribution). For the full list, see [Google Scholar](https://scholar.google.com/citations?user=xvFUxVsAAAAJ&hl=en).
 
 <div class="publications">
 

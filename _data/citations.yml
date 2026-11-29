@@ -1,24 +1,36 @@
 metadata:
-  last_updated: '2026-08-28'
+  last_updated: '2026-11-29'
 papers:
   xvFUxVsAAAAJ:0EnyYjriUFMC:
     citations: 17
     title: Scalable distance-based multi-agent relative state estimation via block multiconvex optimization
     year: '2024'
   xvFUxVsAAAAJ:3fE2CSJIrl8C:
-    citations: 8
+    citations: 16
     title: 'FLOAT drone: A fully-actuated coaxial aerial robot for close-proximity operations'
     year: '2025'
   xvFUxVsAAAAJ:4DMP91E08xMC:
-    citations: 23
+    citations: 30
     title: "Multi\u2010mechanism encapsulation in a bio\u2010stimulant\u2010based smart nanocarrier enhances fusarium head blight control through synergistic action and triggered release"
     year: '2025'
+  xvFUxVsAAAAJ:7PzlFSSx8tAC:
+    citations: 2
+    title: Grounding Generated Video Plans in Simulation Towards Versatile Dexterous Controllers
+    year: '2026'
+  xvFUxVsAAAAJ:IWHjjKOFINEC:
+    citations: 16
+    title: Precise aggressive aerial maneuvers with sensorimotor policies
+    year: '2026'
   xvFUxVsAAAAJ:KlAtU1dfN6UC:
-    citations: 6
+    citations: 7
     title: Automatic generation of aerobatic flight in complex environments via diffusion models
     year: '2025'
+  xvFUxVsAAAAJ:L8Ckcad2t8MC:
+    citations: 1
+    title: Learning In-Hand Object Reaching to General 6D Poses
+    year: '2026'
   xvFUxVsAAAAJ:M3ejUd6NZC8C:
-    citations: 7
+    citations: 10
     title: Flying in clutter on monocular rgb by learning in 3d radiance fields with domain adaptation
     year: '2026'
   xvFUxVsAAAAJ:QIV2ME_5wuYC:
@@ -30,34 +42,34 @@ papers:
     title: A decoupled and linear framework for global outlier rejection over planar pose graph
     year: '2023'
   xvFUxVsAAAAJ:ULOm3_A8WrAC:
-    citations: 10
+    citations: 14
     title: Reactive aerobatic flight via reinforcement learning
     year: '2025'
   xvFUxVsAAAAJ:UebtZRa9Y70C:
-    citations: 44
+    citations: 53
     title: Learning speed adaptation for flight in clutter
     year: '2024'
-  xvFUxVsAAAAJ:Wp0gIr-vW9MC:
-    citations: 7
-    title: Precise aggressive aerial maneuvers with sensorimotor policies
-    year: '2026'
   xvFUxVsAAAAJ:Zph67rFs4hoC:
-    citations: 49
+    citations: 60
     title: Fast iterative region inflation for computing large 2-d/3-d convex regions of obstacle-free space
     year: '2025'
   xvFUxVsAAAAJ:aqlVkmm33-oC:
-    citations: 25
+    citations: 42
     title: Flying on point clouds with reinforcement learning
     year: '2025'
+  xvFUxVsAAAAJ:dhFuZR0502QC:
+    citations: 1
+    title: Assembling Two Parts in One Hand
+    year: '2026'
   xvFUxVsAAAAJ:mVmsd5A6BfQC:
-    citations: 30
+    citations: 37
     title: Whole-body control through narrow gaps from pixels to action
     year: '2025'
   xvFUxVsAAAAJ:qxL8FJ1GzNcC:
-    citations: 6
+    citations: 14
     title: 'Navdreamer: Video models as zero-shot 3d navigators'
     year: '2026'
   xvFUxVsAAAAJ:u-x6o8ySG0sC:
-    citations: 17
+    citations: 20
     title: "Knitting Shape\u2010Memory Alloy Wires for Riding a Robot: Constraint Matters for the Curvilinear Actuation"
     year: '2022'
